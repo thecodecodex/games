@@ -1,6 +1,6 @@
-# Mesa Codex
+# Tabulim
 
-Aplicativos Android do [Mesa Codex](https://games.thecodecodex.com), com jogos de mesa, cartas e tabuleiro.
+Aplicativos Android do [Tabulim](https://tabulim.com), com cartas, tabuleiros e muitos jogos.
 
 Este repositório guarda só este README e, quando forem liberados, os APKs. O código-fonte não fica aqui.
 
@@ -11,8 +11,8 @@ Este repositório guarda só este README e, quando forem liberados, os APKs. O c
 
 Enquanto isso, use o navegador:
 
-- **Celular ou computador:** [games.thecodecodex.com](https://games.thecodecodex.com)
-- **TV:** abra `games.thecodecodex.com/tv` e leia o QR Code com o celular.
+- **Celular ou computador:** [tabulim.com](https://tabulim.com)
+- **TV:** abra `tabulim.com/tv` e leia o QR Code com o celular.
 
 ## App para Android TV
 
@@ -20,6 +20,6 @@ O app abre o modo televisor: a TV mostra a mesa e cada pessoa joga pelo próprio
 internet.
 
 Baixe os APKs apenas neste repositório ou pelos links de
-[games.thecodecodex.com](https://games.thecodecodex.com).
+[tabulim.com](https://tabulim.com).
 
 [Política de privacidade](https://thecodecodex.com/pt/privacy/)
